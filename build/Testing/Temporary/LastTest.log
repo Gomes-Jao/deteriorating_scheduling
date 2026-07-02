@@ -1,0 +1,19 @@
+Start testing: Jun 17 19:28 Hora Padrão de Buenos Aires
+----------------------------------------------------------
+1/1 Testing: correctness
+1/1 Test: correctness
+Command: "C:/Users/victo/Documents/pesquisa_operacional/deteriorating_scheduling/build/test_correctness.exe"
+Directory: C:/Users/victo/Documents/pesquisa_operacional/deteriorating_scheduling/build
+"correctness" start time: Jun 17 19:28 Hora Padrão de Buenos Aires
+Output:
+----------------------------------------------------------
+All 3000 randomized tests passed.
+<end of output>
+Test time =   1.49 sec
+----------------------------------------------------------
+Test Passed.
+"correctness" end time: Jun 17 19:28 Hora Padrão de Buenos Aires
+"correctness" time elapsed: 00:00:01
+----------------------------------------------------------
+
+End testing: Jun 17 19:28 Hora Padrão de Buenos Aires

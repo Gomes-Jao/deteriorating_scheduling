@@ -1,6 +1,0 @@
-C:/Users/victo/Documents/pesquisa_operacional/deteriorating_scheduling/build/CMakeFiles/scheduling_core.dir
-C:/Users/victo/Documents/pesquisa_operacional/deteriorating_scheduling/build/CMakeFiles/scheduler.dir
-C:/Users/victo/Documents/pesquisa_operacional/deteriorating_scheduling/build/CMakeFiles/test_correctness.dir
-C:/Users/victo/Documents/pesquisa_operacional/deteriorating_scheduling/build/CMakeFiles/test.dir
-C:/Users/victo/Documents/pesquisa_operacional/deteriorating_scheduling/build/CMakeFiles/edit_cache.dir
-C:/Users/victo/Documents/pesquisa_operacional/deteriorating_scheduling/build/CMakeFiles/rebuild_cache.dir
